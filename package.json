@@ -7,7 +7,7 @@
   "description": "AI summaries of parental concerns for movies, TV shows, and books",
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": ">=24"
   },
   "scripts": {
     "dev:api": "tsx watch --clear-screen=false src/server/index.ts",
